@@ -14,11 +14,6 @@ identificar y describir interesados:
 
 
 
-
-
-
-Tablero de visión del producto
-
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/VISION.png)
 
 Obtener. Requisitos Funcionales y No Funcionales:
