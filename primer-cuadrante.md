@@ -14,7 +14,7 @@ identificar y describir interesados:
 
 
 
-hacer tablero de visión del producto:
+
 
 
 Tablero de visión del producto
