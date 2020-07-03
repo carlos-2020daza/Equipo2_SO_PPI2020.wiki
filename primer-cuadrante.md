@@ -8,9 +8,11 @@ en la actualidad se da muchos casos sobre las personas que no tienen instructore
 
 identificar y describir interesados:
 
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/MATRIZ%20DE%20INTERESADOS.png)
+
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/MATRIZ%202.png)
 
-![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/MATRIZ%20DE%20INTERESADOS.png)
+
 
 hacer tablero de visión del producto:
 
