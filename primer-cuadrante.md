@@ -16,9 +16,6 @@ identificar y describir interesados:
 
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/VISION.png)
 
-Obtener. Requisitos Funcionales y No Funcionales:
-
-![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/REQUISITOS.png)
 
 Realizar Validación con menos 5 Usuarios.
 
