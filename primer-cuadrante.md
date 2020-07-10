@@ -4,7 +4,7 @@ espina de pescado:
 
 problema o necesidad o tema de interés y sus antecedentes :
 
-en la actualidad se da muchos casos sobre las personas que no tienen instructores de Entrenamientos físicos, uno de los problema es por su economía por ello terminan haciendo las Rutinas mal hechas terminando con problemas breves. una de las condiciones Patológicas que se asocian al entrenamiento físico y en especial al entrenamiento Con pesas es la vigorexia Si no nos informamos al respecto, podemos Dañar nuestro cuerpo además de estar haciendo un trabajo completamente inútil. Efectivamente, las consecuencias de los ejercicios mal hechos pueden ser Devastadoras.
+en la actualidad se da muchos casos sobre las personas que no tienen instructores de Entrenamientos físicos, uno de los problema es por su economía por ello terminan haciendo las Rutinas mal hechas. terminando con problemas breves. una de las condiciones Patológicas que se asocian al entrenamiento físico y en especial al entrenamiento Con pesas es la vigorexia Si no nos informamos al respecto, podemos Dañar nuestro cuerpo además de estar haciendo un trabajo completamente inútil. Efectivamente, las consecuencias de los ejercicios mal hechos pueden ser Devastadoras.
 
 identificar y describir interesados:
 
