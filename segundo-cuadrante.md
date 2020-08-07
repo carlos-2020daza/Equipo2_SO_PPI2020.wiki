@@ -6,7 +6,7 @@ Criterios de Aceptación
 
 mapa 
 
-![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/fgbnhjy.png)
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/WhatsApp%20Image%202020-08-07%20at%2011.32.25%20AM.jpeg)
 
 prototipo de media o alta fidelidad 
 https://marvelapp.com/prototype/4ijacbd
