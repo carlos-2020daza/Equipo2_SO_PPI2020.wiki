@@ -4,6 +4,12 @@ Criterios de Aceptación
 
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/cffcfcfcfcf.png)
 
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/historia%20de%20usuario%20img%201.png)
+
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/Imagen2.png)
+
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/Imagen3.png)
+
 mapa 
 
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/WhatsApp%20Image%202020-08-07%20at%2011.32.25%20AM.jpeg)
