@@ -43,4 +43,4 @@ tener el manejo de errores ya que es crucial. Ya que si los usuarios mejorara la
 sistema.
 
 
-![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/ppii.png)
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/flujo%20de%20tareas.png)
