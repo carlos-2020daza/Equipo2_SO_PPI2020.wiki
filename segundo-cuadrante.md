@@ -49,3 +49,4 @@ sistema.
 
 ![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/edfrt.png)
 
+![](https://raw.githubusercontent.com/carlos-2020daza/Equipo2_SO_PPI2020/master/ghghghghgh.png)
